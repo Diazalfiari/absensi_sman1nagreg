@@ -6,9 +6,19 @@ import heroImage from '../assets/images/smansan2.jpg';
 
 const accessPoints = [
   {
+    role: 'Siswa',
+    description: 'Lihat informasi kehadiran dan jadwal sekolah.',
+    tone: 'bg-[#eaf0ff] dark:bg-[#26377D]',
+  },
+  {
     role: 'Guru',
-    description: 'Buka jadwal mengajar dan isi presensi siswa.',
+    description: 'Kelola presensi kelas dan pantau riwayat kehadiran.',
     tone: 'bg-[#f3f5f8] dark:bg-[#1b1d22]',
+  },
+  {
+    role: 'Admin',
+    description: 'Atur pengguna, kelas, jadwal, dan laporan sekolah.',
+    tone: 'bg-[#f7f1df] dark:bg-[#292615]',
   },
 ];
 
@@ -93,13 +103,11 @@ const Home = () => {
           <div className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-[0.76fr_1.24fr] lg:gap-20 lg:px-8 lg:py-24">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">Dibuat untuk alur sekolah</p>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">Iterasi 1</p>
               <h2 id="access-title" className="mt-4 max-w-sm font-display text-3xl font-semibold leading-tight tracking-[-0.035em] text-zinc-50 sm:text-4xl">
-                Alur kerja presensi Guru.
+                Semua peran punya ruang kerja yang jelas.
               </h2>
               <p className="mt-5 max-w-sm text-sm leading-7 text-zinc-500 dark:text-zinc-400">
-                Masuk untuk membuka jadwal mengajar dan mencatat kehadiran kelas.
-                                  <p className="mt-2 text-sm font-medium text-zinc-50">Guru</p>
+                Masuk sekali, lalu gunakan fitur yang sesuai dengan tanggung jawab Anda di sekolah.
               </p>
             </div>
 
