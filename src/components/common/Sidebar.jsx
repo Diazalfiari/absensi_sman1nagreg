@@ -9,25 +9,9 @@ import logoSmansan from '../../assets/images/logosmansan.png';
 import { useSidebar } from '../../contexts/SidebarContext';
 
 const menuItems = {
-  admin: [
-    { path: '/admin', label: 'Dashboard', icon: 'dashboard' },
-    { path: '/admin/rekapitulasi', label: 'Rekapitulasi', icon: 'report' },
-    { path: '/admin/laporan-bulanan', label: 'Laporan Bulanan', icon: 'report' },
-    { path: '/admin/tambah-jadwal', label: 'Tambah Jadwal', icon: 'calendar' },
-    { path: '/admin/manajemen-pengguna', label: 'Manajemen Pengguna', icon: 'users' },
-    { path: '/admin/manajemen-kelas', label: 'Manajemen Kelas', icon: 'class' },
-    { path: '/admin/manajemen-mapel', label: 'Manajemen Mapel', icon: 'book' },
-    { path: '/admin/log-aktivitas', label: 'Log Aktivitas', icon: 'history' },
-  ],
   guru: [
     { path: '/guru', label: 'Dashboard', icon: 'dashboard' },
     { path: '/guru/Jadwal-mengajar', label: 'Jadwal Mengajar', icon: 'calendar' },
-    { path: '/guru/riwayat', label: 'Riwayat', icon: 'history' },
-  ],
-  siswa: [
-    { path: '/siswa', label: 'Dashboard', icon: 'dashboard' },
-    { path: '/siswa/jadwal', label: 'Jadwal Pelajaran', icon: 'calendar' },
-    { path: '/siswa/riwayat', label: 'Riwayat', icon: 'history' },
   ],
 };
 
