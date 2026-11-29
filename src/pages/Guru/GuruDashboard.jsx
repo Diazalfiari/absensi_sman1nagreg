@@ -46,7 +46,7 @@ const GuruDashboard = () => {
                 Siap mengelola sesi belajar hari ini?
               </h1>
               <p className="relative mt-5 max-w-lg text-sm leading-7 text-[#c5cfe0] sm:text-base">
-                Buka jadwal untuk memulai presensi, atau tinjau kembali catatan mengajar yang sudah tersimpan.
+                Buka jadwal untuk memulai sesi dan mengisi presensi kelas.
               </p>
               <div className="relative mt-8 flex flex-wrap items-center gap-3">
                 <span className="rounded-[5px] border border-[#9eafff]/30 bg-[#9eafff]/10 px-3 py-1.5 text-xs font-semibold text-[#d8deff]">Guru aktif</span>
@@ -77,7 +77,7 @@ const GuruDashboard = () => {
               <p className="text-xs text-zinc-500">Dua jalur utama untuk aktivitas mengajar</p>
             </div>
 
-            <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+            <div className="grid max-w-2xl grid-cols-1 gap-4">
               <article className="group flex min-h-[250px] flex-col justify-between rounded-3xl border border-[#c8d4f4] bg-[#eaf0ff] p-6 text-[#172654] shadow-[0_16px_45px_rgba(41,67,143,0.08)] transition-all duration-200 hover:-translate-y-1 hover:border-[#26377D] dark:border-[#30457f] dark:bg-[#26377D] dark:text-[#eef2ff]">
                 <div>
                   <div className="flex items-start justify-between gap-4">
@@ -100,28 +100,6 @@ const GuruDashboard = () => {
                 </Button>
               </article>
 
-              <article className="group flex min-h-[250px] flex-col justify-between rounded-3xl border border-zinc-800/80 bg-zinc-900/60 p-6 shadow-[0_16px_45px_rgba(15,23,42,0.06)] transition-all duration-200 hover:-translate-y-1 hover:border-zinc-700">
-                <div>
-                  <div className="flex items-start justify-between gap-4">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-950 text-zinc-500" aria-hidden="true">
-                      <VisualIcon name="history" className="h-4 w-4" />
-                    </span>
-                    <span className="text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500">Arsip</span>
-                  </div>
-                  <h3 className="mt-8 font-display text-2xl font-semibold tracking-[-0.04em] text-zinc-50">Riwayat Absensi</h3>
-                  <p className="mt-3 max-w-md text-sm leading-6 text-zinc-500 dark:text-zinc-400">
-                    Tinjau catatan kehadiran siswa dan sesi pembelajaran yang pernah Anda jalankan.
-                  </p>
-                </div>
-                <Button
-                  variant="outline"
-                  onClick={() => navigate('/guru/riwayat')}
-                  size="md"
-                  className="mt-6 self-start border-zinc-700 text-zinc-200 hover:bg-zinc-800"
-                >
-                  Lihat Riwayat <span aria-hidden="true">&#8594;</span>
-                </Button>
-              </article>
             </div>
           </section>
 
@@ -144,8 +122,8 @@ const GuruDashboard = () => {
               </div>
               <div className="border-t border-zinc-800 pt-4">
                 <p className="text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500">03</p>
-                <p className="mt-3 font-semibold text-zinc-50">Tinjau riwayat</p>
-                <p className="mt-2 text-sm leading-6 text-zinc-500 dark:text-zinc-400">Pastikan catatan sesi tersimpan dan mudah ditemukan.</p>
+                <p className="mt-3 font-semibold text-zinc-50">Simpan presensi</p>
+                <p className="mt-2 text-sm leading-6 text-zinc-500 dark:text-zinc-400">Konfirmasi status kehadiran siswa sebelum menyelesaikan sesi.</p>
               </div>
             </div>
           </section>
