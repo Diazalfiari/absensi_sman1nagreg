@@ -110,7 +110,7 @@ const RekapTable = ({ data }) => {
         <table className="w-full min-w-[920px]">
           <caption className="sr-only">Tabel rekapitulasi kehadiran siswa berdasarkan tanggal dan kelas</caption>
           <thead>
-            <tr className="border-b border-zinc-800/80 bg-[#eaf0ff] text-[#52628e] dark:bg-[#152143] dark:text-[#b4bfdf]">
+            <tr className="border-b border-zinc-800/80 bg-[#26377D] text-[#ffffff] dark:bg-[#26377D] dark:text-[#ffffff]">
               <th className="px-5 py-4 text-left text-[0.65rem] font-semibold uppercase tracking-[0.16em]">No</th>
               <th className="px-5 py-4 text-left text-[0.65rem] font-semibold uppercase tracking-[0.16em]">Tanggal</th>
               <th className="px-5 py-4 text-left text-[0.65rem] font-semibold uppercase tracking-[0.16em]">Kelas</th>
@@ -142,7 +142,7 @@ const RekapTable = ({ data }) => {
                   <td className="px-5 py-4 text-center">
                     <button
                       onClick={() => handleShowDetail(item.kelas)}
-                      className="rounded-lg border border-[#c8d4f4] bg-[#eaf0ff] px-3 py-2 text-sm font-semibold text-[#29438f] transition-all hover:border-[#29438f] hover:bg-[#dce6ff] dark:border-[#30457f] dark:bg-[#152143] dark:text-[#aebcff] dark:hover:border-[#9eafff]"
+                      className="rounded-lg border border-[#c8d4f4] bg-[#eaf0ff] px-3 py-2 text-sm font-semibold text-[#26377D] transition-all hover:border-[#26377D] hover:bg-[#dce6ff] dark:border-[#30457f] dark:bg-[#26377D] dark:text-[#aebcff] dark:hover:border-[#9eafff]"
                     >
                       Lihat detail
                     </button>

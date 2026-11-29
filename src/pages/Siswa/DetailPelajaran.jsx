@@ -93,7 +93,7 @@ const DetailPelajaran = () => {
   const kuisEvaluasi = sessionData?.kuisEvaluasi || sessionData?.kuis_evaluasi || 'Tidak ada kuis evaluasi pada sesi ini.';
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="siswa" />
 
       <main className="mt-16 flex-1 p-5 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">

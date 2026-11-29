@@ -32,14 +32,14 @@ const GuruDashboard = () => {
   }, [navigate]);
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="guru" />
 
       <main className="mt-16 flex-1 p-5 transition-all duration-300 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
         <div className="mx-auto max-w-7xl space-y-8">
-          <section className="grid overflow-hidden rounded-3xl border border-[#30457f] bg-[#172654] text-white shadow-[0_24px_70px_rgba(23,38,84,0.2)] dark:bg-[#111b3c] lg:grid-cols-[1.3fr_0.7fr]">
+          <section className="grid overflow-hidden rounded-3xl bg-[#172654] text-white shadow-[0_24px_70px_rgba(23,38,84,0.2)] dark:bg-[#111b3c] lg:grid-cols-[1.3fr_0.7fr]">
             <div className="relative overflow-hidden p-6 sm:p-8 lg:p-10">
-              <div className="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full bg-[#9eafff]/10 blur-3xl" aria-hidden="true" />
+              <div className="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full blur-3xl" aria-hidden="true" />
               <p className="relative text-xs font-semibold uppercase tracking-[0.2em] text-[#aebcff]">Ruang kerja guru</p>
               <p className="relative mt-6 text-sm text-[#c5cfe0]">Selamat datang, {currentUser?.nama || 'Guru'}.</p>
               <h1 className="relative mt-3 max-w-xl font-display text-4xl font-semibold tracking-[-0.06em] sm:text-5xl">
@@ -49,7 +49,7 @@ const GuruDashboard = () => {
                 Buka jadwal untuk memulai presensi, atau tinjau kembali catatan mengajar yang sudah tersimpan.
               </p>
               <div className="relative mt-8 flex flex-wrap items-center gap-3">
-                <span className="rounded-full border border-[#9eafff]/30 bg-[#9eafff]/10 px-3 py-1.5 text-xs font-semibold text-[#d8deff]">Guru aktif</span>
+                <span className="rounded-[5px] border border-[#9eafff]/30 bg-[#9eafff]/10 px-3 py-1.5 text-xs font-semibold text-[#d8deff]">Guru aktif</span>
                 <span className="text-xs text-[#c5cfe0]">NIP {currentUser?.nip || '-'}</span>
               </div>
             </div>
@@ -71,17 +71,17 @@ const GuruDashboard = () => {
           <section>
             <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#9eafff]">Akses cepat</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#9eafff]">Akses cepat</p>
                 <h2 className="mt-2 font-display text-2xl font-semibold tracking-[-0.04em] text-zinc-50">Pilih pekerjaan berikutnya</h2>
               </div>
               <p className="text-xs text-zinc-500">Dua jalur utama untuk aktivitas mengajar</p>
             </div>
 
             <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-              <article className="group flex min-h-[250px] flex-col justify-between rounded-3xl border border-[#c8d4f4] bg-[#eaf0ff] p-6 text-[#172654] shadow-[0_16px_45px_rgba(41,67,143,0.08)] transition-all duration-200 hover:-translate-y-1 hover:border-[#29438f] dark:border-[#30457f] dark:bg-[#152143] dark:text-[#eef2ff]">
+              <article className="group flex min-h-[250px] flex-col justify-between rounded-3xl border border-[#c8d4f4] bg-[#eaf0ff] p-6 text-[#172654] shadow-[0_16px_45px_rgba(41,67,143,0.08)] transition-all duration-200 hover:-translate-y-1 hover:border-[#26377D] dark:border-[#30457f] dark:bg-[#26377D] dark:text-[#eef2ff]">
                 <div>
                   <div className="flex items-start justify-between gap-4">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#29438f] text-white dark:bg-[#9eafff] dark:text-[#172654]" aria-hidden="true">
+                    <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#26377D] text-white dark:bg-[#9eafff] dark:text-[#172654]" aria-hidden="true">
                       <VisualIcon name="calendar" className="h-4 w-4" />
                     </span>
                     <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#52628e] dark:text-[#b4bfdf]">Prioritas</span>
@@ -127,7 +127,7 @@ const GuruDashboard = () => {
 
           <section className="rounded-3xl border border-zinc-800/80 bg-zinc-900/60 p-6 sm:p-7">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#9eafff]">Alur kerja</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#9eafff]">Alur kerja</p>
               <h2 className="mt-2 font-display text-2xl font-semibold tracking-[-0.04em] text-zinc-50">Dari jadwal ke rekap</h2>
               <p className="mt-2 text-sm leading-6 text-zinc-500 dark:text-zinc-400">Gunakan alur singkat ini untuk menjaga pencatatan presensi tetap konsisten.</p>
             </div>

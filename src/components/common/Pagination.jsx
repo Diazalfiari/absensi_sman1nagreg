@@ -32,7 +32,7 @@ const Pagination = ({
             aria-current={currentPage === i ? 'page' : undefined}
             className={`rounded-lg px-2 py-1.5 text-xs font-semibold transition-all sm:px-3 sm:py-2 sm:text-sm ${
               currentPage === i
-                ? 'bg-[#29438f] text-white dark:bg-[#9eafff] dark:text-[#172654]'
+                ? 'bg-[#26377D] text-white dark:bg-[#9eafff] dark:text-[#172654]'
                 : 'border border-zinc-700 bg-zinc-800 text-zinc-300 hover:bg-zinc-700'
             }`}
           >

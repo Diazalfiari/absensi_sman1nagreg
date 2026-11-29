@@ -289,7 +289,7 @@ const handlePasteKeyDown = (e) => {
             variant="primary"
             onClick={handleSaveBulk}
             disabled={!previewData.length || isSubmitting}
-            className="!bg-[#29438f] hover:!bg-[#203674] shadow-md shadow-blue-950/40"
+            className="!bg-[#26377D] hover:!bg-[#203674] shadow-md shadow-blue-950/40"
           >
             {isSubmitting
               ? 'Menyimpan...'

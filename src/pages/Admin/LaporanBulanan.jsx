@@ -219,14 +219,14 @@ const LaporanBulanan = () => {
   };
 
   return (
-    <div className="min-h-[100dvh] bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="min-h-[100dvh] bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="admin" />
 
       <main className="mt-16 p-5 transition-all duration-300 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
         <div className="mx-auto max-w-7xl space-y-8">
           <header className="flex flex-col gap-6 border-b border-zinc-800/80 pb-8 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#29438f] dark:text-[#9eafff]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">
                 Administrasi akademik
               </p>
               <h1 className="mt-3 font-display text-4xl font-semibold tracking-[-0.05em] text-zinc-50 sm:text-5xl">
@@ -236,7 +236,7 @@ const LaporanBulanan = () => {
                 Baca pola kehadiran siswa per hari dan siapkan laporan sekolah dalam format Excel.
               </p>
             </div>
-            <div className="rounded-2xl border border-[#c8d4f4] bg-[#eaf0ff] px-5 py-4 text-[#29438f] dark:border-[#30457f] dark:bg-[#152143] dark:text-[#aebcff]">
+            <div className="rounded-2xl border border-[#c8d4f4] bg-[#eaf0ff] px-5 py-4 text-[#26377D] dark:border-[#30457f] dark:bg-[#26377D] dark:text-[#aebcff]">
               <p className="text-xs font-semibold uppercase tracking-[0.16em]">Periode aktif</p>
               <p className="mt-2 font-display text-2xl font-semibold tracking-[-0.04em]">{bulanName} {filters.tahun}</p>
               <p className="mt-1 text-xs opacity-75">Kelas {filters.kelas || '-'}</p>
@@ -311,7 +311,7 @@ const LaporanBulanan = () => {
           <section className="overflow-hidden rounded-3xl border border-zinc-800/80 bg-zinc-900/60">
             <div className="flex flex-col gap-4 border-b border-zinc-800/80 p-5 sm:flex-row sm:items-end sm:justify-between sm:p-6">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#9eafff]">Data harian</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#9eafff]">Data harian</p>
                 <h2 className="mt-2 font-display text-2xl font-semibold tracking-[-0.04em] text-zinc-50">Tabel presensi siswa</h2>
                 <p className="mt-2 text-sm leading-6 text-zinc-500 dark:text-zinc-400">
                   Geser tabel ke samping untuk melihat seluruh tanggal dan rekap.

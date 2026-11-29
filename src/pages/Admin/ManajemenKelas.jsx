@@ -10,7 +10,7 @@ import KelulusanAngkatanModal from '../../components/admin/class/KelulusanAngkat
 import { kelasService } from '../../services/kelasService';
 
 const gradeGroups = [
-  { tingkat: 'X', label: 'Kelas X', prefix: 'X-', accent: 'bg-[#eaf0ff] text-[#29438f] dark:bg-[#152143] dark:text-[#aebcff]' },
+  { tingkat: 'X', label: 'Kelas X', prefix: 'X-', accent: 'bg-[#eaf0ff] text-[#26377D] dark:bg-[#26377D] dark:text-[#aebcff]' },
   { tingkat: 'XI', label: 'Kelas XI', prefix: 'XI-', accent: 'bg-[#f7f1df] text-[#8b681d] dark:bg-[#292615] dark:text-[#f0cb69]' },
   { tingkat: 'XII', label: 'Kelas XII', prefix: 'XII-', accent: 'bg-[#eef5f0] text-[#2d6a43] dark:bg-[#172b20] dark:text-[#9ad1ad]' },
 ];
@@ -111,7 +111,7 @@ const ManajemenKelas = () => {
         <div className="mx-auto max-w-7xl space-y-8">
           <header className="flex flex-col gap-6 border-b border-zinc-800/80 pb-8 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#29438f] dark:text-[#9eafff]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">
                 Administrasi akademik
               </p>
               <h2 className="mt-3 font-display text-4xl font-semibold tracking-[-0.05em] text-zinc-50 sm:text-5xl">
@@ -121,8 +121,8 @@ const ManajemenKelas = () => {
                 Kelola struktur 36 rombel kelas, mutasi siswa, penetapan wali kelas, serta kenaikan kelas dan kelulusan serentak 1 angkatan.
               </p>
             </div>
-            <div className="flex shrink-0 items-center gap-3 rounded-2xl border border-[#c8d4f4] bg-[#eaf0ff] px-4 py-3 text-[#29438f] dark:border-[#30457f] dark:bg-[#152143] dark:text-[#aebcff]">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#29438f] text-white dark:bg-[#9eafff] dark:text-[#172654]" aria-hidden="true">
+            <div className="flex shrink-0 items-center gap-3 rounded-2xl border border-[#c8d4f4] bg-[#eaf0ff] px-4 py-3 text-[#26377D] dark:border-[#30457f] dark:bg-[#26377D] dark:text-[#aebcff]">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#26377D] text-white dark:bg-[#9eafff] dark:text-[#172654]" aria-hidden="true">
                 <VisualIcon name="class" className="h-4 w-4" />
               </span>
               <div>
@@ -135,7 +135,7 @@ const ManajemenKelas = () => {
           {/* ── Summary Stats Banner ── */}
           <section className="grid overflow-hidden rounded-3xl border border-[#30457f] bg-[#172654] text-white shadow-[0_24px_70px_rgba(23,38,84,0.2)] dark:bg-[#111b3c] sm:grid-cols-[1.25fr_1fr]">
             <div className="relative overflow-hidden p-6 sm:p-8">
-              <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-[#9eafff]/10 blur-3xl" aria-hidden="true" />
+              <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full blur-3xl" aria-hidden="true" />
               <p className="relative text-xs font-semibold uppercase tracking-[0.18em] text-[#aebcff]">Ringkasan Data</p>
               <h3 className="relative mt-4 max-w-md font-display text-2xl font-semibold tracking-[-0.04em] sm:text-3xl">
                 36 Rombel dalam Satu Tampilan

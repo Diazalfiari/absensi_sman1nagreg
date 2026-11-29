@@ -22,8 +22,8 @@ const FilterSection = ({ filters, onFilterChange, onResetFilter, onReset, availa
     <section className="mb-8 rounded-2xl border border-zinc-800/80 bg-zinc-900 p-6 sm:p-8">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#9eafff]">Filter data</p>
-          <h3 className="mt-3 text-xl font-semibold text-zinc-50">Persempit rekapitulasi</h3>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#9eafff]">Filter data</p>
+          <h3 className="mt-3 text-xl font-semibold text-zinc-50">Saring Data Rekapitulasi</h3>
         </div>
         <span className="text-xs text-zinc-500">Perbarui parameter untuk melihat hasil terbaru.</span>
       </div>
@@ -36,7 +36,7 @@ const FilterSection = ({ filters, onFilterChange, onResetFilter, onReset, availa
             name="kelas"
             value={filters.kelas}
             onChange={onFilterChange}
-            className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-100 focus:border-[#29438f] focus:outline-none focus:ring-2 focus:ring-[#29438f]/40"
+            className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-100 focus:border-[#26377D] focus:outline-none focus:ring-2 focus:ring-[#26377D]/40"
           >
             <option value="all">Semua Kelas</option>
             {classesToDisplay.map((kelas) => (
@@ -55,7 +55,7 @@ const FilterSection = ({ filters, onFilterChange, onResetFilter, onReset, availa
             name="startDate"
             value={filters.startDate}
             onChange={onFilterChange}
-            className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-100 focus:border-[#29438f] focus:outline-none focus:ring-2 focus:ring-[#29438f]/40"
+            className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-100 focus:border-[#26377D] focus:outline-none focus:ring-2 focus:ring-[#26377D]/40"
           />
         </div>
 
@@ -67,7 +67,7 @@ const FilterSection = ({ filters, onFilterChange, onResetFilter, onReset, availa
             name="endDate"
             value={filters.endDate}
             onChange={onFilterChange}
-            className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-100 focus:border-[#29438f] focus:outline-none focus:ring-2 focus:ring-[#29438f]/40"
+            className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-100 focus:border-[#26377D] focus:outline-none focus:ring-2 focus:ring-[#26377D]/40"
           />
         </div>
 

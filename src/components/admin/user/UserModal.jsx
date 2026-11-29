@@ -110,7 +110,7 @@ const UserModal = ({ isOpen, role, onClose, onSaveManual, onSaveBulk }) => {
               onClick={() => handleMethodChange(m.id)}
               className={`flex-1 py-2 rounded-lg text-xs sm:text-sm font-medium transition-colors ${
                 addMethod === m.id
-                  ? 'bg-[#29438f] text-white shadow'
+                  ? 'bg-[#26377D] text-white shadow'
                   : 'text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/60'
               }`}
             >

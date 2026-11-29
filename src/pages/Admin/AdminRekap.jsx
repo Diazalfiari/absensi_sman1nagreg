@@ -11,6 +11,7 @@ import { getCurrentUser, calculatePercentage } from '../../utils/helpers';
 import Footer from '../../components/common/Footer';
 import { presensiService } from '../../services/presensiService';
 import { kelasService } from '../../services/kelasService';
+import { FileSpreadsheet } from 'lucide-react';
 
 const AdminRekap = () => {
   const navigate = useNavigate();
@@ -279,11 +280,12 @@ const AdminRekap = () => {
             </div>
             <div className="flex items-center gap-3 w-full sm:w-auto">
               <Button
-                variant="primary"
+                variant=""
                 onClick={handleExportExcel}
                 className="flex items-center justify-center gap-2 w-full sm:w-auto !bg-[#2e7d32] hover:!bg-[#1b5e20] text-white border-none shadow-sm"
               >
-                <span>📊</span> Ekspor Rekap Excel
+                <FileSpreadsheet className="w-4 h-4" />
+                <span>Ekspor Rekap Excel</span> 
               </Button>
             </div>
           </div>

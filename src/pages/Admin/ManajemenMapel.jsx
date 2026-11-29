@@ -215,7 +215,7 @@ const ManajemenMapel = () => {
   };
 
   return (
-    <div className="min-h-[100dvh] bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="min-h-[100dvh] bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="admin" />
 
       <main className="mt-16 p-5 transition-all duration-300 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
@@ -242,7 +242,7 @@ const ManajemenMapel = () => {
                 type="button"
                 variant="primary"
                 onClick={handleOpenAddModal}
-                className="!bg-[#29438f] hover:!bg-[#203674] shadow-lg shadow-blue-900/20 gap-2 font-medium"
+                className="!bg-[#26377D] !text-white hover:!bg-[#2d4b9f] shadow-lg shadow-blue-900/20 gap-2 font-medium"
               >
                 <span>+ Tambah Mata Pelajaran</span>
               </Button>
@@ -259,26 +259,26 @@ const ManajemenMapel = () => {
 
             <div className="rounded-2xl border border-blue-500/20 bg-blue-500/10 p-5 shadow-sm">
               <p className="text-xs font-semibold uppercase tracking-wider text-blue-400">Kelompok Umum</p>
-              <p className="mt-2 text-3xl font-bold text-blue-300">{loading ? '-' : stats.umum}</p>
-              <p className="mt-1 text-xs text-blue-500/80">Wajib seluruh siswa</p>
+              <p className="mt-2 text-3xl font-bold text-blue-400">{loading ? '-' : stats.umum}</p>
+              <p className="mt-1 text-xs text-blue-400">Wajib seluruh siswa</p>
             </div>
 
             <div className="rounded-2xl border border-purple-500/20 bg-purple-500/10 p-5 shadow-sm">
               <p className="text-xs font-semibold uppercase tracking-wider text-purple-400">Kelompok Pilihan</p>
-              <p className="mt-2 text-3xl font-bold text-purple-300">{loading ? '-' : stats.pilihan}</p>
-              <p className="mt-1 text-xs text-purple-500/80">Fase F / Minat Bakat</p>
+              <p className="mt-2 text-3xl font-bold text-purple-400">{loading ? '-' : stats.pilihan}</p>
+              <p className="mt-1 text-xs text-purple-400">Fase F / Minat Bakat</p>
             </div>
 
             <div className="rounded-2xl border border-amber-500/20 bg-amber-500/10 p-5 shadow-sm">
               <p className="text-xs font-semibold uppercase tracking-wider text-amber-400">Muatan Lokal</p>
-              <p className="mt-2 text-3xl font-bold text-amber-300">{loading ? '-' : stats.mulok}</p>
-              <p className="mt-1 text-xs text-amber-500/80">Bahasa Sunda & Daerah</p>
+              <p className="mt-2 text-3xl font-bold text-amber-400">{loading ? '-' : stats.mulok}</p>
+              <p className="mt-1 text-xs text-amber-400">Bahasa Sunda & Daerah</p>
             </div>
 
             <div className="col-span-2 sm:col-span-1 rounded-2xl border border-emerald-500/20 bg-emerald-500/10 p-5 shadow-sm">
               <p className="text-xs font-semibold uppercase tracking-wider text-emerald-400">Jadwal Aktif</p>
-              <p className="mt-2 text-3xl font-bold text-emerald-300">{loading ? '-' : stats.totalJadwal}</p>
-              <p className="mt-1 text-xs text-emerald-500/80">Sesi kelas mingguan</p>
+              <p className="mt-2 text-3xl font-bold text-emerald-400">{loading ? '-' : stats.totalJadwal}</p>
+              <p className="mt-1 text-xs text-emerald-400">Sesi kelas mingguan</p>
             </div>
           </section>
 
@@ -291,7 +291,7 @@ const ManajemenMapel = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Cari berdasarkan nama atau kode mapel (misal: MAT-X, Fisika, PPKN-X)..."
-                className="w-full rounded-xl border border-zinc-800 bg-zinc-950 px-4 py-2.5 pl-10 text-sm text-zinc-100 placeholder-zinc-600 focus:border-[#29438f] focus:outline-none focus:ring-1 focus:ring-[#29438f] transition-all"
+                className="w-full rounded-xl border border-zinc-800 bg-zinc-950 px-4 py-2.5 pl-10 text-sm text-zinc-100 placeholder-zinc-600 focus:border-[#26377D] focus:outline-none focus:ring-1 focus:ring-[#26377D] transition-all"
               />
               <svg
                 className="absolute left-3.5 top-3 h-4 w-4 text-zinc-500"
@@ -322,7 +322,7 @@ const ManajemenMapel = () => {
                   onClick={() => setSelectedKategori(kat)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors whitespace-nowrap ${
                     selectedKategori === kat
-                      ? 'bg-[#29438f] text-white shadow-sm'
+                      ? 'bg-[#26377D] text-white shadow-sm'
                       : 'bg-zinc-950 border border-zinc-800 text-zinc-400 hover:text-zinc-200 hover:bg-zinc-900'
                   }`}
                 >
@@ -588,7 +588,7 @@ const ManajemenMapel = () => {
               type="submit"
               variant="primary"
               disabled={formSubmitting}
-              className="!bg-[#29438f] hover:!bg-[#203674]"
+              className="!bg-[#26377D] hover:!bg-[#203674]"
             >
               {formSubmitting
                 ? 'Menyimpan...'

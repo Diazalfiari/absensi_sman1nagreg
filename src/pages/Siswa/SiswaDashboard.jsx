@@ -53,7 +53,7 @@ const SiswaDashboard = () => {
   ).length;
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="siswa" />
 
       <main className="mt-16 flex-1 p-5 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
@@ -209,13 +209,13 @@ const SiswaDashboard = () => {
 
             {/* Aksi Berikutnya & Ringkasan Kehadiran */}
             <aside className="space-y-6">
-              <div className="rounded-3xl border border-[#30457f] bg-[#eaf0ff] p-5 text-[#172654] shadow-[0_16px_45px_rgba(41,67,143,0.08)] dark:bg-[#152143] dark:text-[#eef2ff] sm:p-7">
+              <div className="rounded-3xl border border-[#30457f] bg-[#eaf0ff] p-5 text-[#172654] shadow-[0_16px_45px_rgba(41,67,143,0.08)] dark:bg-[#26377D] dark:text-[#eef2ff] sm:p-7">
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#52628e] dark:text-[#aebcff]">Aksi belajar</p>
                     <h2 className="mt-2 font-display text-2xl font-semibold tracking-[-0.04em]">Kalender &amp; Materi</h2>
                   </div>
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#29438f] text-white dark:bg-[#9eafff] dark:text-[#172654]" aria-hidden="true">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#26377D] text-white dark:bg-[#9eafff] dark:text-[#172654]" aria-hidden="true">
                     <VisualIcon name="calendar" className="h-4 w-4" />
                   </span>
                 </div>

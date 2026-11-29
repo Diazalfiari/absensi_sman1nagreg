@@ -57,7 +57,7 @@ const Login = () => {
   return (
     <>
       {loading && <Loading fullscreen text="Sedang memverifikasi kredensial..." />}
-      <div className="min-h-[100dvh] overflow-hidden bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/20">
+      <div className="min-h-[100dvh] overflow-hidden bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/20">
         <main className="mx-auto grid min-h-[100dvh] max-w-[1600px] lg:grid-cols-[0.9fr_1.1fr]">
           <aside className="hidden min-h-[100dvh] grid-rows-[minmax(0,1fr)_auto] gap-8 p-6 lg:grid xl:p-8">
             <figure className="min-h-0 overflow-hidden rounded-3xl border border-zinc-800/70 bg-zinc-900 shadow-[0_24px_70px_rgba(15,23,42,0.16)] dark:shadow-[0_24px_70px_rgba(0,0,0,0.3)]">
@@ -68,7 +68,7 @@ const Login = () => {
               />
             </figure>
             <div className="max-w-xl pb-3 pl-2 xl:pb-6 xl:pl-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#29438f] dark:text-[#9eafff]">SMAN 1 Nagreg</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">SMAN 1 Nagreg</p>
               <h2 className="mt-4 max-w-lg font-display text-3xl font-semibold leading-tight tracking-[-0.035em] text-zinc-50 xl:text-4xl">
                 Kehadiran dimulai dari akses yang sederhana.
               </h2>
@@ -96,7 +96,7 @@ const Login = () => {
               </div>
 
               <div className="mb-8">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#29438f] dark:text-[#9eafff]">Portal Kehadiran Sekolah</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">Portal Kehadiran Sekolah</p>
                 <h1 className="mt-3 font-display text-3xl font-semibold leading-tight tracking-[-0.04em] text-zinc-50 sm:text-4xl">
                   Sistem Presensi Siswa
                 </h1>
@@ -127,7 +127,7 @@ const Login = () => {
                       value={identifier}
                       onChange={handleInputChange}
                       autoFocus
-                      className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-50 placeholder-zinc-500 transition-colors focus:border-[#29438f] focus:outline-none focus:ring-2 focus:ring-[#29438f]/40 font-mono text-base"
+                      className="w-full rounded-xl border border-zinc-700 bg-zinc-800 px-4 py-3 text-zinc-50 placeholder-zinc-500 transition-colors focus:border-[#26377D] focus:outline-none focus:ring-2 focus:ring-[#26377D]/40 font-mono text-base"
                       placeholder="Masukkan NIP..."
                     />
                     <p className="mt-2 text-xs text-zinc-500 leading-relaxed">
@@ -141,7 +141,7 @@ const Login = () => {
                       variant="primary"
                       fullWidth
                       disabled={loading}
-                      className="!rounded-xl !bg-[#29438f] !text-white shadow-[0_12px_28px_rgba(41,67,143,0.24)] hover:!bg-[#203674] py-3 text-sm font-semibold"
+                      className="!rounded-xl !bg-[#26377D] !text-white shadow-[0_12px_28px_rgba(41,67,143,0.24)] hover:!bg-[#203674] py-3 text-sm font-semibold"
                     >
                       {loading ? 'Memverifikasi...' : 'Masuk'}
                     </Button>

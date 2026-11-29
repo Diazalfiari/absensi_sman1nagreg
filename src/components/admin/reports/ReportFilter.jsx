@@ -1,7 +1,8 @@
 import React from 'react';
 import Button from '../../common/Button';
+import { FileSpreadsheet } from 'lucide-react';
 
-const inputClasses = 'w-full rounded-xl border border-zinc-800 bg-zinc-950 px-4 py-3 text-sm text-zinc-50 transition-colors focus:border-[#29438f] focus:outline-none focus:ring-2 focus:ring-[#29438f]/20 dark:focus:border-[#9eafff]';
+const inputClasses = 'w-full rounded-xl border border-zinc-800 bg-zinc-950 px-4 py-3 text-sm text-zinc-50 transition-colors focus:border-[#26377D] focus:outline-none focus:ring-2 focus:ring-[#26377D]/20 dark:focus:border-[#9eafff]';
 const labelClasses = 'mb-2 block text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500';
 
 const ReportFilter = ({
@@ -16,7 +17,7 @@ const ReportFilter = ({
     <section className="rounded-3xl border border-zinc-800/80 bg-zinc-900/60 p-5 sm:p-6">
       <div className="flex flex-col gap-4 border-b border-zinc-800/80 pb-5 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#9eafff]">Pengaturan laporan</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#9eafff]">Pengaturan laporan</p>
           <h2 className="mt-2 font-display text-2xl font-semibold tracking-[-0.04em] text-zinc-50">Atur tampilan data</h2>
           <p className="mt-2 text-sm leading-6 text-zinc-500 dark:text-zinc-400">Pilih periode dan cakupan laporan yang ingin ditinjau.</p>
         </div>
@@ -31,7 +32,7 @@ const ReportFilter = ({
             name="bulan"
             value={filters.bulan}
             onChange={onFilterChange}
-            className={`${inputClasses} dark-select`}
+            className={inputClasses}
           >
             {bulanOptions.map((bulan) => (
               <option key={bulan.value} value={bulan.value}>{bulan.label}</option>
@@ -60,7 +61,7 @@ const ReportFilter = ({
             name="kelas"
             value={filters.kelas}
             onChange={onFilterChange}
-            className={`${inputClasses} dark-select`}
+            className={inputClasses}
           >
             {kelasOptions.map((kelas) => (
               <option key={kelas} value={kelas}>{kelas}</option>
@@ -75,7 +76,7 @@ const ReportFilter = ({
             name="mataPelajaran"
             value={filters.mataPelajaran}
             onChange={onFilterChange}
-            className={`${inputClasses} dark-select`}
+            className={inputClasses}
           >
             {dataMapel.length === 0 ? (
               <option value="">Memuat mata pelajaran...</option>
@@ -91,9 +92,10 @@ const ReportFilter = ({
           <Button
             variant="primary"
             onClick={onExport}
-            className="!w-full !bg-[#29438f] !text-white hover:!bg-[#20336f]"
+            className="!w-full !bg-[#26377D] !text-white hover:!bg-[#20336f]"
           >
-            Export ke Excel
+            <FileSpreadsheet className="w-4 h-4" />
+            Ekspor ke Excel
           </Button>
         </div>
       </div>

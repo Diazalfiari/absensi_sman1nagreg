@@ -98,7 +98,7 @@ const PindahKelasModal = ({
                   onClick={() => setSelectedTingkat(t)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
                     selectedTingkat === t
-                      ? 'bg-[#29438f] text-white shadow-sm'
+                      ? 'bg-[#26377D] text-white shadow-sm'
                       : 'bg-zinc-900 text-zinc-400 hover:bg-zinc-800 hover:text-zinc-200 border border-zinc-800'
                   }`}
                 >

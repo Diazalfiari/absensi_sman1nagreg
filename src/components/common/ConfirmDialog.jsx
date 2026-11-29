@@ -1,5 +1,6 @@
 import React from 'react';
 import Button from './Button';
+import { AlertTriangle, AlertCircle, CheckCircle2, Info } from 'lucide-react';
 
 const ConfirmDialog = ({ 
   isOpen, 
@@ -17,13 +18,17 @@ const ConfirmDialog = ({
   const getIconAndColor = () => {
     switch (type) {
       case 'warning':
-        return { icon: '⚠️', color: 'amber' };
+        return { icon: <AlertTriangle className="w-6 h-6 text-amber-500" />, 
+          color: 'amber'};
       case 'danger':
-        return { icon: '🚨', color: 'red' };
+        return { icon: <AlertCircle className="w-6 h-6 text-red-500" />, 
+          color: 'red' };
       case 'success':
-        return { icon: '✅', color: 'emerald' };
+        return { icon: <CheckCircle2 className="w-6 h-6 text-emerald-500" />, 
+          color: 'emerald' };
       default:
-        return { icon: 'ℹ️', color: 'primary' };
+        return { icon: <Info className="w-6 h-6 text-blue-500" />, 
+          color: 'primary' };
     }
   };
 

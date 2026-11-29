@@ -422,7 +422,7 @@ const DetailSesi = () => {
     return (
       <div className="flex min-h-[100dvh] items-center justify-center bg-zinc-950 px-5 text-zinc-50">
         <div className="w-full max-w-md rounded-3xl border border-zinc-800 bg-zinc-900/70 p-8 text-center shadow-[0_20px_60px_rgba(15,23,42,0.16)]">
-          <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#eaf0ff] text-[#29438f] dark:bg-[#1b2a54] dark:text-[#aebcff]" aria-hidden="true">
+          <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#eaf0ff] text-[#26377D] dark:bg-[#1b2a54] dark:text-[#aebcff]" aria-hidden="true">
             <VisualIcon name="calendar" className="h-5 w-5" />
           </span>
           <h1 className="mt-5 font-display text-2xl font-semibold tracking-[-0.04em]">Data sesi tidak ditemukan</h1>
@@ -436,7 +436,7 @@ const DetailSesi = () => {
   }
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="guru" />
 
       <main className="mt-16 flex-1 p-5 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
@@ -454,7 +454,7 @@ const DetailSesi = () => {
 
           <section className="grid overflow-hidden rounded-[28px] border border-[#30457f] bg-[#172654] text-white shadow-[0_24px_70px_rgba(23,38,84,0.2)] dark:bg-[#111b3c] lg:grid-cols-[1.3fr_0.7fr]">
             <div className="relative overflow-hidden p-6 sm:p-8 lg:p-10">
-              <div className="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full bg-[#9eafff]/10 blur-3xl" aria-hidden="true" />
+              <div className="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full blur-3xl" aria-hidden="true" />
               <p className="relative text-xs font-semibold uppercase tracking-[0.2em] text-[#aebcff]">Sesi mengajar</p>
               <h1 className="relative mt-5 font-display text-4xl font-semibold tracking-[-0.06em] sm:text-5xl">{schedule.mataPelajaran}</h1>
               <p className="relative mt-3 text-lg font-medium text-[#d8deff]">Kelas {activeSchedule.kelas || schedule?.kelas}</p>

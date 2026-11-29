@@ -146,7 +146,7 @@ const JadwalPelajaran = () => {
   const daysWithSchedulesCount = days.filter((d) => d && hasSchedule(d)).length;
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="siswa" />
 
       <main className="mt-16 flex-1 p-5 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
@@ -280,7 +280,7 @@ const JadwalPelajaran = () => {
                   <span>Ada pelajaran</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <span className="h-3 w-3 rounded-full bg-[#29438f] ring-1 ring-[#9eafff]" aria-hidden="true" />
+                  <span className="h-3 w-3 rounded-full bg-[#26377D] ring-1 ring-[#9eafff]" aria-hidden="true" />
                   <span>Tanggal terpilih</span>
                 </div>
               </div>

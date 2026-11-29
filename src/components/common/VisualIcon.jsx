@@ -28,66 +28,143 @@ const VisualIcon = ({ name = 'dashboard', className = '' }) => {
   }
 
   if (name === 'calendar') {
-    return (
-      <span className={`${baseClass} relative h-4 w-4 rounded-[3px] border-2 border-current`} aria-hidden="true">
-        <span className="absolute -top-1.5 left-1 h-1.5 w-0.5 rounded-full bg-current" />
-        <span className="absolute -top-1.5 right-1 h-1.5 w-0.5 rounded-full bg-current" />
-        <span className="absolute left-0.5 right-0.5 top-1.5 border-t border-current" />
-      </span>
-    );
-  }
+  return (
+    <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Kotak utama kalender dengan sudut membulat */}
+        <rect x="3" y="4" width="18" height="18" rx="3" ry="3" />
+        {/* Dua pin pengait atas yang ujungnya membulat */}
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        {/* Garis pembatas horizontal penuh dari kiri ke kanan */}
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
+    </span>
+  );
+}
 
   if (name === 'history') {
     return (
-      <span className={`${baseClass} relative h-4 w-4`} aria-hidden="true">
-        <span className="absolute left-0.5 top-1 h-3 w-3 rounded-full border-2 border-current" />
-        <span className="absolute left-1.5 top-0 h-1.5 w-1.5 border-l-2 border-t-2 border-current" />
-        <span className="absolute left-2.5 top-1.5 h-1.5 w-0.5 origin-bottom rotate-[-35deg] rounded-full bg-current" />
-        <span className="absolute left-2.5 top-2.5 h-0.5 w-1.5 rotate-[25deg] rounded-full bg-current" />
-      </span>
-    );
+      <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Panah sudut siku di kiri atas */}
+        <path d="M3 4v5h5" />
+        {/* Lengkungan lingkaran terputus dari kiri atas memutar ke kiri tengah */}
+        <path d="M3.05 13A9 9 0 1 0 6 5.3L3 9" />
+        {/* Jarum jam (tegak ke atas & serong ke kanan bawah) */}
+        <path d="M12 7v5l3 2" />
+      </svg>
+    </span>
+  );
   }
 
   if (name === 'report') {
-    return (
-      <span className={`${baseClass} flex h-4 w-4 items-end justify-center gap-0.5`} aria-hidden="true">
-        <span className="h-1.5 w-1 rounded-sm bg-current" />
-        <span className="h-2.5 w-1 rounded-sm bg-current" />
-        <span className="h-3.5 w-1 rounded-sm bg-current" />
-      </span>
-    );
-  }
+  return (
+    <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Batang kiri (pendek) */}
+        <line x1="6" y1="20" x2="6" y2="14" />
+        {/* Batang tengah (sedang) */}
+        <line x1="12" y1="20" x2="12" y2="10" />
+        {/* Batang kanan (tinggi) */}
+        <line x1="18" y1="20" x2="18" y2="4" />
+      </svg>
+    </span>
+  );
+}
 
   if (name === 'users') {
-    return (
-      <span className={`${baseClass} relative h-4 w-4`} aria-hidden="true">
-        <span className="absolute left-1 top-0.5 h-1.5 w-1.5 rounded-full border-2 border-current" />
-        <span className="absolute left-0.5 top-2.5 h-1.5 w-3 rounded-t-full border-2 border-current border-b-0" />
-        <span className="absolute right-0.5 top-1.5 h-1.5 w-1.5 rounded-full border border-current" />
-        <span className="absolute right-0 top-3 h-1 w-1.5 rounded-t-full border border-current border-b-0" />
-      </span>
-    );
-  }
+  return (
+    <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Bahu/badan orang pertama (kiri) dengan ujung melengkung ke bawah */}
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        {/* Kepala orang pertama (kiri) */}
+        <circle cx="9" cy="7" r="4" />
+        {/* Bahu/badan orang kedua di belakang (kanan) */}
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+        {/* Lengkungan kepala orang kedua di belakang (kanan) */}
+        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+      </svg>
+    </span>
+  );
+}
 
   if (name === 'class') {
-    return (
-      <span className={`${baseClass} relative h-4 w-4 rounded-sm border-2 border-current`} aria-hidden="true">
-        <span className="absolute left-1 top-1 h-0.5 w-2 rounded-full bg-current" />
-        <span className="absolute left-1 top-2 h-0.5 w-1.5 rounded-full bg-current" />
-        <span className="absolute bottom-1 left-1 h-0.5 w-2 rounded-full bg-current" />
-      </span>
-    );
-  }
+  return (
+    <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Kotak luar dengan sudut membulat */}
+        <rect x="3" y="3" width="18" height="18" rx="3" ry="3" />
+        {/* Garis pembatas horizontal bagian atas */}
+        <line x1="3" y1="9" x2="21" y2="9" />
+        {/* Garis pembatas vertikal dari garis horizontal hingga ke bawah */}
+        <line x1="9" y1="9" x2="9" y2="21" />
+      </svg>
+    </span>
+  );
+}
 
   if (name === 'book') {
-    return (
-      <span className={`${baseClass} relative h-4 w-4`} aria-hidden="true">
-        <span className="absolute left-0.5 top-1 h-3 w-1.5 rounded-l-sm border-2 border-current border-r-0" />
-        <span className="absolute right-0.5 top-1 h-3 w-1.5 rounded-r-sm border-2 border-current border-l-0" />
-        <span className="absolute left-1/2 top-1 h-3 -translate-x-1/2 border-l border-current" />
-      </span>
-    );
-  }
+  return (
+    <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Kotak luar dengan sudut membulat */}
+        <rect x="3" y="3" width="18" height="18" rx="3" ry="3" />
+        {/* Garis pembatas vertikal tepat di tengah */}
+        <line x1="12" y1="3" x2="12" y2="21" />
+      </svg>
+    </span>
+  );
+}
 
   if (name === 'task') {
     return (
@@ -116,10 +193,23 @@ const VisualIcon = ({ name = 'dashboard', className = '' }) => {
   }
 
   if (name === 'play') {
-    return (
-      <span className={`${baseClass} ml-0.5 h-0 w-0 border-y-[5px] border-l-[7px] border-y-transparent border-l-current`} aria-hidden="true" />
-    );
-  }
+  return (
+    <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Segitiga play outline dengan sudut membulat */}
+        <polygon points="6 3 20 12 6 21 6 3" />
+      </svg>
+    </span>
+  );
+}
 
   if (name === 'question') {
     return (
@@ -141,14 +231,27 @@ const VisualIcon = ({ name = 'dashboard', className = '' }) => {
   }
 
   if (name === 'logout') {
-    return (
-      <span className={`${baseClass} relative h-4 w-4 rounded-full border-2 border-current`} aria-hidden="true">
-        <span className="absolute -right-1 top-1/2 h-0.5 w-2 -translate-y-1/2 rounded-full bg-current" />
-        <span className="absolute -right-1 top-1/2 h-1.5 w-1.5 -translate-y-1/2 rotate-45 border-r-2 border-t-2 border-current" />
-        <span className="absolute left-1/2 top-0 h-1.5 w-0.5 -translate-x-1/2 bg-zinc-800" />
-      </span>
-    );
-  }
+  return (
+    <span className={`${baseClass} inline-flex h-4 w-4 items-center justify-center`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-full w-full"
+      >
+        {/* Bingkai pintu terbuka di sisi kiri */}
+        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+        {/* Kepala panah di sebelah kanan */}
+        <polyline points="16 17 21 12 16 7" />
+        {/* Batang garis panah horizontal di tengah */}
+        <line x1="21" y1="12" x2="9" y2="12" />
+      </svg>
+    </span>
+  );
+}
 
   return (
     <span className={`${baseClass} grid h-4 w-4 grid-cols-2 gap-0.5`} aria-hidden="true">

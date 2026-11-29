@@ -2,11 +2,11 @@ import React from 'react';
 
 const StatCard = ({ title, value, icon, color = 'primary', subtitle }) => {
   const iconColors = {
-    primary: 'text-[#29438f] bg-[#eaf0ff] border-[#c8d4f4] dark:text-[#aebcff] dark:bg-[#1c2c5e] dark:border-[#30457f]',
+    primary: 'text-[#26377D] bg-[#eaf0ff] border-[#c8d4f4] dark:text-[#aebcff] dark:bg-[#1c2c5e] dark:border-[#30457f]',
     success: 'text-emerald-700 bg-emerald-500/10 border-emerald-500/20 dark:text-emerald-300',
     warning: 'text-amber-700 bg-amber-500/10 border-amber-500/20 dark:text-amber-300',
     danger: 'text-rose-700 bg-rose-500/10 border-rose-500/20 dark:text-rose-300',
-    info: 'text-[#29438f] bg-[#eaf0ff] border-[#c8d4f4] dark:text-[#aebcff] dark:bg-[#1c2c5e] dark:border-[#30457f]',
+    info: 'text-[#26377D] bg-[#eaf0ff] border-[#c8d4f4] dark:text-[#aebcff] dark:bg-[#1c2c5e] dark:border-[#30457f]',
   };
 
   return (
@@ -19,7 +19,7 @@ const StatCard = ({ title, value, icon, color = 'primary', subtitle }) => {
         </div>
         <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-xs font-bold ${iconColors[color]}`} aria-hidden="true">{icon || title.charAt(0)}</span>
       </div>
-      <div className={`mt-5 h-1 w-12 rounded-full ${color === 'success' ? 'bg-emerald-600 dark:bg-emerald-400' : color === 'warning' ? 'bg-amber-600 dark:bg-amber-400' : color === 'danger' ? 'bg-rose-600 dark:bg-rose-400' : 'bg-[#29438f] dark:bg-[#9eafff]'}`} aria-hidden="true" />
+      <div className={`mt-5 h-1 w-12 rounded-full ${color === 'success' ? 'bg-emerald-600 dark:bg-emerald-400' : color === 'warning' ? 'bg-amber-600 dark:bg-amber-400' : color === 'danger' ? 'bg-rose-600 dark:bg-rose-400' : 'bg-[#26377D] dark:bg-[#9eafff]'}`} aria-hidden="true" />
     </article>
   );
 };

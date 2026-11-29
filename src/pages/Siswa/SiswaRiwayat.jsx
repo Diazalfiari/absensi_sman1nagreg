@@ -80,7 +80,7 @@ const SiswaRiwayat = () => {
   };
 
   return (
-    <div className="bg-zinc-950 min-h-[100dvh] text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="bg-zinc-950 min-h-[100dvh] text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="siswa" />
 
       <main className="mt-16 flex-1 p-5 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">

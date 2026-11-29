@@ -18,7 +18,7 @@ const MonthlyAttendanceTable = ({ presensiData, daysInMonth, bulan, tahun }) => 
                   <th colSpan={daysInMonth} className="border border-[#30457f] px-3 py-2 text-center text-xs font-semibold uppercase tracking-[0.12em]">Tanggal</th>
                   <th colSpan="5" className="border border-[#30457f] px-3 py-2 text-center text-xs font-semibold uppercase tracking-[0.12em]">Rekap</th>
                 </tr>
-                <tr className="border-b border-[#30457f] bg-[#eaf0ff] text-[#52628e] dark:bg-[#152143] dark:text-[#b4bfdf]">
+                <tr className="border-b border-[#30457f] bg-[#eaf0ff] text-[#52628e] dark:bg-[#26377D] dark:text-[#b4bfdf]">
                   {Array.from({ length: daysInMonth }, (_, i) => i + 1).map(day => (
                     <th key={day} className="border border-[#c8d4f4] px-2 py-2 text-center text-xs dark:border-[#30457f]">
                       <div>{day.toString().padStart(2, '0')}</div>
@@ -36,7 +36,7 @@ const MonthlyAttendanceTable = ({ presensiData, daysInMonth, bulan, tahun }) => 
               </thead>
               <tbody className="text-zinc-300">
                 {presensiData.map((siswa, index) => (
-                  <tr key={siswa.id} className="border-b border-zinc-800/80 transition-colors hover:bg-[#eaf0ff]/50 dark:hover:bg-[#152143]/50">
+                  <tr key={siswa.id} className="border-b border-zinc-800/80 transition-colors hover:bg-[#eaf0ff]/50 dark:hover:bg-[#26377D]/50">
                     <td className="border-r border-zinc-800/80 px-3 py-2 text-center text-zinc-500">{index + 1}</td>
                     <td className="border-r border-zinc-800/80 px-3 py-2 text-center text-zinc-500 font-mono">{siswa.nisn || siswa.nipd || '-'}</td>
                     <td className="border-r border-zinc-800/80 px-3 py-2 font-semibold text-zinc-50">{siswa.nama}</td>

@@ -180,7 +180,7 @@ const UserForm = ({ role, user, classList = [], subjectList = [], onChange, onSu
       <Button type="button" variant="outline" onClick={onCancel}>
         Batal
       </Button>
-      <Button type="submit" variant="primary" className="!bg-[#29438f] hover:!bg-[#203674]">
+      <Button type="submit" variant="primary" className="!bg-[#26377D] hover:!bg-[#203674]">
         Simpan Data
       </Button>
     </div>

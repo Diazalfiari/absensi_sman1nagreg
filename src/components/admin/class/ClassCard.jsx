@@ -7,7 +7,7 @@ const ClassCard = ({ kelas, jumlahSiswa, waliKelas, onClick }) => {
     <button
       type="button"
       onClick={onClick}
-      className="group flex min-h-[218px] w-full flex-col rounded-2xl border border-zinc-800/80 bg-zinc-900 p-5 text-left shadow-[0_12px_40px_rgba(15,23,42,0.04)] transition-all duration-200 hover:-translate-y-1 hover:border-[#9eafff] hover:shadow-[0_18px_45px_rgba(41,67,143,0.14)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#29438f] focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
+      className="group flex min-h-[218px] w-full flex-col rounded-2xl border border-zinc-800/80 bg-zinc-900 p-5 text-left shadow-[0_12px_40px_rgba(15,23,42,0.04)] transition-all duration-200 hover:-translate-y-1 hover:border-[#9eafff] hover:shadow-[0_18px_45px_rgba(41,67,143,0.14)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#26377D] focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
     >
       <div className="flex items-start justify-between gap-4">
         <div>
@@ -23,7 +23,7 @@ const ClassCard = ({ kelas, jumlahSiswa, waliKelas, onClick }) => {
               </span>
             )}
           </div>
-          <h3 className="mt-2 font-display text-3xl font-semibold tracking-[-0.05em] text-zinc-50 transition-colors group-hover:text-[#29438f] dark:group-hover:text-[#aebcff]">
+          <h3 className="mt-2 font-display text-3xl font-semibold tracking-[-0.05em] text-zinc-50 transition-colors group-hover:text-[#26377D] dark:group-hover:text-[#aebcff]">
             {kelas}
           </h3>
         </div>
@@ -31,7 +31,7 @@ const ClassCard = ({ kelas, jumlahSiswa, waliKelas, onClick }) => {
           className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border text-xs font-bold ${
             isGrade12
               ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-400'
-              : 'border-[#c8d4f4] bg-[#eaf0ff] text-[#29438f] dark:border-[#30457f] dark:bg-[#152143] dark:text-[#aebcff]'
+              : 'border-[#c8d4f4] bg-[#eaf0ff] text-[#26377D] dark:border-[#30457f] dark:bg-[#26377D] dark:text-[#aebcff]'
           }`}
           aria-hidden="true"
         >
@@ -56,7 +56,7 @@ const ClassCard = ({ kelas, jumlahSiswa, waliKelas, onClick }) => {
         <span className="text-xs font-medium text-zinc-500">
           {isGrade12 ? 'Kelola kelulusan & siswa' : 'Kelola kenaikan & siswa'}
         </span>
-        <span className="inline-flex items-center gap-1 text-sm font-semibold text-[#29438f] transition-transform group-hover:translate-x-1 dark:text-[#aebcff]">
+        <span className="inline-flex items-center gap-1 text-sm font-semibold text-[#26377D] transition-transform group-hover:translate-x-1 dark:text-[#aebcff]">
           Detail <span aria-hidden="true">&#8594;</span>
         </span>
       </div>

@@ -18,7 +18,7 @@ const JadwalMengajar = () => {
   const navigate = useNavigate();
   const currentUser = getCurrentUser();
   const [currentMonth, setCurrentMonth] = useState(new Date());
-  const [selectedDate, setSelectedDate] = useState(new Date());
+  const [selectedDate, setSelectedDate] = useState(null);
   const [schedulesList, setSchedulesList] = useState([]);
   const [, setLoading] = useState(true);
 
@@ -156,7 +156,7 @@ const JadwalMengajar = () => {
   const selectedSchedules = selectedDate ? getScheduleForDate(selectedDate) : [];
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="guru" />
 
       <main className="mt-16 flex-1 p-5 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
@@ -245,7 +245,7 @@ const JadwalMengajar = () => {
                   <span>Ada jadwal</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <span className="h-3 w-3 rounded-full bg-[#29438f] ring-1 ring-[#9eafff]" aria-hidden="true" />
+                  <span className="h-3 w-3 rounded-full bg-[#26377D] ring-1 ring-[#9eafff]" aria-hidden="true" />
                   <span>Tanggal terpilih</span>
                 </div>
               </div>
@@ -321,7 +321,7 @@ const JadwalMengajar = () => {
                     </div>
                   ) : (
                     <div className="px-4 py-10 text-center">
-                      <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#eaf0ff] text-[#29438f] dark:bg-[#1b2a54] dark:text-[#aebcff]" aria-hidden="true">
+                      <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#eaf0ff] text-[#26377D] dark:bg-[#1b2a54] dark:text-[#aebcff]" aria-hidden="true">
                         <VisualIcon name="calendar" className="h-5 w-5" />
                       </span>
                       <p className="mt-5 font-semibold text-zinc-200">Belum ada tanggal dipilih</p>

@@ -522,8 +522,8 @@ const ManajemenPengguna = () => {
                                 title={user.is_active !== 0 ? 'Klik untuk menonaktifkan pengguna' : 'Klik untuk mengaktifkan pengguna'}
                                 className={`px-2.5 py-1.5 text-xs font-medium rounded-md border transition-all flex items-center gap-1.5 ${
                                   user.is_active !== 0
-                                    ? 'bg-amber-500/10 text-amber-300 border-amber-500/30 hover:bg-amber-500/20 hover:border-amber-500/50'
-                                    : 'bg-emerald-500/10 text-emerald-300 border-emerald-500/30 hover:bg-emerald-500/20 hover:border-emerald-500/50'
+                                    ? 'bg-amber-500/10 text-amber-500 border-amber-500/30 hover:bg-amber-500/20 hover:border-amber-500/50'
+                                    : 'bg-emerald-500/10 text-emerald-500 border-emerald-500/30 hover:bg-emerald-500/20 hover:border-emerald-500/50'
                                 }`}
                               >
                                 <span className={`h-1.5 w-1.5 rounded-full ${user.is_active !== 0 ? 'bg-amber-400' : 'bg-emerald-400'}`} />

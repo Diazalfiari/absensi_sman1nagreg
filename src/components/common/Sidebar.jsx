@@ -79,7 +79,7 @@ const Sidebar = ({ role }) => {
                   <span
                     className={`flex shrink-0 items-center justify-center font-bold h-8 w-8 rounded-full transition-colors ${
                       isActive
-                        ? 'bg-[#29438f] text-white dark:bg-[#9eafff] dark:text-[#172654]'
+                        ? 'bg-[#26377D] text-white dark:bg-[#9eafff] dark:text-[#172654]'
                         : 'bg-transparent text-inherit'
                     }`}
                     aria-hidden="true"
@@ -102,14 +102,14 @@ const Sidebar = ({ role }) => {
                   isCollapsed ? 'justify-center p-2.5' : 'gap-3 px-3 py-2.5'
                 } ${
                   isActive
-                    ? 'border-[#c8d4f4] bg-[#eaf0ff] text-[#29438f] dark:border-[#30457f] dark:bg-[#152143] dark:text-[#aebcff] shadow-sm font-semibold'
+                    ? 'border-[#c8d4f4] bg-[#eaf0ff] text-[#26377D] dark:border-[#30457f] dark:bg-[#26377D] dark:text-[#aebcff] shadow-sm font-semibold'
                     : 'border-transparent text-zinc-400 hover:bg-zinc-900 hover:text-zinc-100'
                 }`}
               >
                 <span
                   className={`flex shrink-0 items-center justify-center font-bold h-8 w-8 rounded-lg text-xs transition-colors ${
                     isActive
-                      ? 'bg-[#29438f] text-white dark:bg-[#9eafff] dark:text-[#172654]'
+                      ? 'bg-[#26377D] text-white dark:bg-[#9eafff] dark:text-[#172654]'
                       : 'bg-zinc-800 text-zinc-400 group-hover:bg-zinc-700 group-hover:text-zinc-200'
                   }`}
                   aria-hidden="true"

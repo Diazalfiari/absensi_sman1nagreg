@@ -9,8 +9,8 @@ import Footer from '../../components/common/Footer';
 
 const metricAccent = {
   blue: {
-    bar: 'bg-[#29438f] dark:bg-[#9eafff]',
-    icon: 'bg-[#eaf0ff] text-[#29438f] dark:bg-[#1c2c5e] dark:text-[#aebcff]',
+    bar: 'bg-[#26377D] dark:bg-[#9eafff]',
+    icon: 'bg-[#eaf0ff] text-[#26377D] dark:bg-[#1c2c5e] dark:text-[#aebcff]',
   },
   green: {
     bar: 'bg-emerald-600 dark:bg-emerald-400',
@@ -57,11 +57,11 @@ const ClassRow = ({ item, attention = false }) => {
           <>
             <div className="hidden h-1.5 w-20 overflow-hidden rounded-full bg-zinc-800 sm:block" aria-hidden="true">
               <div
-                className={`h-full rounded-full ${attention ? 'bg-amber-500' : 'bg-[#29438f] dark:bg-[#9eafff]'}`}
+                className={`h-full rounded-full ${attention ? 'bg-amber-500' : 'bg-[#26377D] dark:bg-[#9eafff]'}`}
                 style={{ width: `${item.percentage}%` }}
               />
             </div>
-            <span className={`min-w-[3.5rem] text-right text-sm font-semibold ${attention ? 'text-amber-600 dark:text-amber-300' : 'text-[#29438f] dark:text-[#aebcff]'}`}>
+            <span className={`min-w-[3.5rem] text-right text-sm font-semibold ${attention ? 'text-amber-600 dark:text-amber-300' : 'text-[#26377D] dark:text-[#aebcff]'}`}>
               {item.percentage}%
             </span>
           </>
@@ -125,14 +125,14 @@ const AdminDashboard = () => {
   ];
 
   return (
-    <div className="min-h-[100dvh] bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/20">
+    <div className="min-h-[100dvh] bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/20">
       <Sidebar role="admin" />
 
       <main className="px-4 pb-16 pt-6 sm:px-6 sm:pt-8 lg:ml-72 lg:px-10 lg:pt-10">
         <div className="mx-auto max-w-7xl">
           <header className="mb-8 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#29438f] dark:text-[#9eafff]">Pusat kontrol sekolah</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">Pusat kontrol sekolah</p>
               <h1 className="mt-3 font-display text-4xl font-semibold tracking-[-0.04em] text-zinc-50 sm:text-5xl">Dashboard Admin</h1>
               <p className="mt-3 text-sm text-zinc-500 dark:text-zinc-400">Selamat datang, {currentUser?.nama}</p>
             </div>
@@ -183,7 +183,7 @@ const AdminDashboard = () => {
             <div className="rounded-2xl border border-zinc-800/80 bg-zinc-900 p-6">
               <div className="flex items-start justify-between gap-6">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#9eafff]">Performa kelas</p>
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#9eafff]">Performa kelas</p>
                   <h2 className="mt-3 text-xl font-semibold text-zinc-50">Kehadiran tertinggi</h2>
                 </div>
                 <span className="text-xs text-zinc-500">{leadingClasses.length} kelas terdata</span>
@@ -220,7 +220,7 @@ const AdminDashboard = () => {
           </section>
 
           <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="rounded-2xl border border-[#30457f] bg-[#152143] p-6 text-[#eef2ff] sm:col-span-2 lg:col-span-4">
+            <div className="rounded-2xl border border-[#30457f] bg-[#26377D] p-6 text-[#eef2ff] sm:col-span-2 lg:col-span-4">
               <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#aebcff]">Rekap terperinci</p>

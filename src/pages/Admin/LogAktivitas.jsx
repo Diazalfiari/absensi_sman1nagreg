@@ -290,7 +290,7 @@ const LogAktivitas = () => {
   };
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/30">
+    <div className="flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/30">
       <Sidebar role="admin" />
 
       <main className="mt-16 flex-1 p-5 sm:p-7 lg:ml-72 lg:mt-0 lg:p-10">
@@ -298,7 +298,7 @@ const LogAktivitas = () => {
           {/* Header Hero Section */}
           <section className="grid overflow-hidden rounded-[28px] border border-[#30457f] bg-[#172654] text-white shadow-[0_24px_70px_rgba(23,38,84,0.2)] dark:bg-[#111b3c] lg:grid-cols-[1.35fr_0.65fr]">
             <div className="relative overflow-hidden p-6 sm:p-8 lg:p-10">
-              <div className="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full bg-[#9eafff]/10 blur-3xl" aria-hidden="true" />
+              <div className="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full  blur-3xl" aria-hidden="true" />
               <p className="relative text-xs font-semibold uppercase tracking-[0.2em] text-[#aebcff]">Audit &amp; Keamanan</p>
               <h1 className="relative mt-4 font-display text-3xl font-semibold tracking-[-0.05em] sm:text-4xl">
                 Log Aktivitas Sistem

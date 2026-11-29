@@ -8,7 +8,7 @@ const accessPoints = [
   {
     role: 'Siswa',
     description: 'Lihat informasi kehadiran dan jadwal sekolah.',
-    tone: 'bg-[#eaf0ff] dark:bg-[#152143]',
+    tone: 'bg-[#eaf0ff] dark:bg-[#26377D]',
   },
   {
     role: 'Guru',
@@ -24,19 +24,19 @@ const accessPoints = [
 
 const Home = () => {
   return (
-    <div className="home-page min-h-[100dvh] overflow-hidden bg-zinc-950 text-zinc-50 selection:bg-[#29438f]/20">
+    <div className="home-page min-h-[100dvh] overflow-hidden bg-zinc-950 text-zinc-50 selection:bg-[#26377D]/20">
       <Navbar transparent={true} />
 
       <main>
         <section className="relative mx-auto max-w-7xl px-6 pb-20 pt-10 sm:pt-16 lg:px-8 lg:pb-28 lg:pt-20">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-[#29438f]/10 blur-3xl dark:bg-[#6d80d8]/10"
+            className="pointer-events-none absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-[#26377D]/10 blur-3xl dark:bg-[#6d80d8]/10"
           />
 
           <div className="relative grid items-center gap-14 lg:grid-cols-[0.93fr_1.07fr] lg:gap-16">
             <div className="max-w-2xl">
-              <div className="mb-7 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#29438f] dark:text-[#9eafff]">
+              <div className="mb-7 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">
                 <span className="h-px w-10 bg-[#e5ba4b]" />
                 Portal kehadiran sekolah
               </div>
@@ -52,7 +52,7 @@ const Home = () => {
               <div className="mt-9 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
                 <Link
                   to="/login"
-                  className="inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-[#29438f] px-6 text-sm font-semibold text-white shadow-[0_14px_32px_rgba(41,67,143,0.24)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#203674] active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e5ba4b] focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
+                  className="inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-[#26377D] px-6 text-sm font-semibold text-white shadow-[0_14px_32px_rgba(41,67,143,0.24)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#203674] active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e5ba4b] focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
                 >
                   Masuk ke sistem
                 </Link>
@@ -70,9 +70,9 @@ const Home = () => {
                   />
                 </figure>
 
-                <aside className="flex min-h-[220px] flex-col justify-between rounded-2xl bg-[#eaf0ff] p-6 text-[#172654] dark:bg-[#152143] dark:text-[#eef2ff] sm:min-h-0">
+                <aside className="flex min-h-[220px] flex-col justify-between rounded-2xl bg-[#eaf0ff] p-6 text-[#172654] dark:bg-[#26377D] dark:text-[#eef2ff] sm:min-h-0">
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#aebcff]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#aebcff]">
                       Satu sistem
                     </p>
                     <p className="mt-5 max-w-[14rem] font-display text-2xl font-semibold leading-tight tracking-[-0.03em]">
@@ -102,7 +102,7 @@ const Home = () => {
         <section className="border-t border-zinc-800/70 bg-zinc-900/40" aria-labelledby="access-title">
           <div className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-[0.76fr_1.24fr] lg:gap-20 lg:px-8 lg:py-24">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#29438f] dark:text-[#9eafff]">Dibuat untuk alur sekolah</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#26377D] dark:text-[#9eafff]">Dibuat untuk alur sekolah</p>
               <h2 id="access-title" className="mt-4 max-w-sm font-display text-3xl font-semibold leading-tight tracking-[-0.035em] text-zinc-50 sm:text-4xl">
                 Semua peran punya ruang kerja yang jelas.
               </h2>
@@ -119,10 +119,10 @@ const Home = () => {
                 >
                   <div className="flex items-start justify-between gap-6">
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#29438f] dark:text-[#aebcff]">{item.role}</p>
+                      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#26377D] dark:text-[#aebcff]">{item.role}</p>
                       <p className="mt-4 max-w-md text-base leading-7 text-[#33436f] dark:text-zinc-300">{item.description}</p>
                     </div>
-                    <span aria-hidden="true" className="text-xl text-[#29438f] dark:text-[#aebcff]">&#8599;</span>
+                    <span aria-hidden="true" className="text-xl text-[#26377D] dark:text-[#aebcff]">&#8599;</span>
                   </div>
                 </article>
               ))}
