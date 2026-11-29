@@ -41,13 +41,6 @@ const Login = () => {
       }
 
       navigate('/guru/Jadwal-mengajar');
-      if (user.role !== 'guru') {
-        await authService.logout();
-        setError('Branch Iterasi 1 saat ini hanya menyediakan akses untuk Guru.');
-        return;
-      }
-
-      navigate('/guru/Jadwal-mengajar');
     } catch (err) {
       setError(err.message || 'Gagal masuk. Periksa kembali NIP Anda.');
     } finally {
