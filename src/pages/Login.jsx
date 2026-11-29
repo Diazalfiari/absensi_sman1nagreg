@@ -34,13 +34,14 @@ const Login = () => {
       const data = await authService.login(trimmed);
       const user = data.user;
 
-      if (user.role !== 'guru') {
+      if (user.role === 'admin') {
+        navigate('/admin/rekapitulasi');
+      } else if (user.role === 'guru') {
+        navigate('/guru/Jadwal-mengajar');
+      } else {
         await authService.logout();
-        setError('Branch Iterasi 1 saat ini hanya menyediakan akses untuk Guru.');
-        return;
+        setError('Akses pada iterasi ini hanya tersedia untuk Guru dan Staf TPMPS.');
       }
-
-      navigate('/guru/Jadwal-mengajar');
     } catch (err) {
       setError(err.message || 'Gagal masuk. Periksa kembali NIP Anda.');
     } finally {

@@ -9,6 +9,10 @@ import logoSmansan from '../../assets/images/logosmansan.png';
 import { useSidebar } from '../../contexts/SidebarContext';
 
 const menuItems = {
+  admin: [
+    { path: '/admin/rekapitulasi', label: 'Rekapitulasi', icon: 'report' },
+    { path: '/admin/laporan-bulanan', label: 'Laporan Bulanan', icon: 'report' },
+  ],
   guru: [
     { path: '/guru', label: 'Dashboard', icon: 'dashboard' },
     { path: '/guru/Jadwal-mengajar', label: 'Jadwal Mengajar', icon: 'calendar' },

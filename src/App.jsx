@@ -9,6 +9,8 @@ import ScrollToTop from './components/common/ScrollToTop';
 // Pages
 import Home from './pages/Home';
 import Login from './pages/Login';
+import AdminRekap from './pages/Admin/AdminRekap';
+import LaporanBulanan from './pages/Admin/LaporanBulanan';
 import GuruDashboard from './pages/Guru/GuruDashboard';
 import JadwalMengajar from './pages/Guru/JadwalMengajar';
 import DetailSesi from './pages/Guru/DetailSesi';
@@ -39,6 +41,24 @@ function App() {
             {/* Public Routes */}
             <Route path="/" element={<Home />} />
             <Route path="/login" element={<Login />} />
+
+            {/* Staf TPMPS Routes */}
+            <Route
+              path="/admin/rekapitulasi"
+              element={
+                <ProtectedRoute allowedRole="admin">
+                  <AdminRekap />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/admin/laporan-bulanan"
+              element={
+                <ProtectedRoute allowedRole="admin">
+                  <LaporanBulanan />
+                </ProtectedRoute>
+              }
+            />
 
             {/* Guru Routes */}
             <Route
